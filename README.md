@@ -8,7 +8,7 @@
 npm install
 ```
 
-## Установка и запуск
+## Запуск
 
 ```bash
 npm run dev
